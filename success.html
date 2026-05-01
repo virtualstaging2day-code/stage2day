@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complete Your Payment | stage2day</title>
+<meta name="robots" content="noindex">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #ffffff;
+    --bg-soft: #f7f7f5;
+    --text: #1a1a1a;
+    --text-muted: #6b6b6b;
+    --accent: #1a1a1a;
+    --accent-hover: #333333;
+    --border: #e5e5e2;
+    --gold: #b8935a;
+  }
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    color: var(--text); background: var(--bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container { max-width: 720px; margin: 0 auto; padding: 80px 24px 60px; text-align: center; }
+
+  .logo {
+    display: inline-block; font-size: 1.25rem; font-weight: 700;
+    letter-spacing: -0.02em; color: var(--gold); text-decoration: none;
+    margin-bottom: 60px;
+  }
+
+  .checkmark {
+    width: 80px; height: 80px; margin: 0 auto 32px;
+    border-radius: 50%; background: var(--gold);
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-size: 2.5rem; font-weight: 700;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 5vw, 3rem); font-weight: 800;
+    letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 16px;
+  }
+  .subhead {
+    font-size: 1.15rem; color: var(--text-muted);
+    margin-bottom: 48px; max-width: 540px; margin-left: auto; margin-right: auto;
+  }
+
+  .step-box {
+    background: var(--bg-soft); border-radius: 16px;
+    padding: 40px 32px; margin-bottom: 32px;
+    text-align: left;
+  }
+  .step-box h2 {
+    font-size: 1.5rem; font-weight: 700; margin-bottom: 8px;
+    letter-spacing: -0.01em;
+  }
+  .step-box .step-sub { color: var(--text-muted); margin-bottom: 28px; }
+
+  .pay-buttons { display: flex; flex-direction: column; gap: 12px; }
+  .pay-btn {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 24px; background: #fff;
+    border: 1.5px solid var(--border); border-radius: 12px;
+    text-decoration: none; color: var(--text);
+    font-weight: 600; font-size: 1rem;
+    transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+  }
+  .pay-btn:hover {
+    border-color: var(--gold); transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+  }
+  .pay-btn .pkg-name { display: flex; flex-direction: column; gap: 2px; }
+  .pay-btn .pkg-detail { font-size: 0.85rem; color: var(--text-muted); font-weight: 400; }
+  .pay-btn .pkg-price {
+    font-size: 1.5rem; font-weight: 800; color: var(--gold);
+    letter-spacing: -0.02em;
+  }
+  .pay-btn .arrow {
+    color: var(--gold); font-size: 1.25rem; margin-left: 12px;
+  }
+
+  .info-row {
+    display: flex; align-items: center; justify-content: center;
+    gap: 24px; flex-wrap: wrap; margin-top: 32px;
+    color: var(--text-muted); font-size: 0.9rem;
+  }
+  .info-row span { display: flex; align-items: center; gap: 6px; }
+
+  .back-link {
+    display: inline-block; margin-top: 40px;
+    color: var(--text-muted); text-decoration: none;
+    font-size: 0.95rem; font-weight: 500;
+  }
+  .back-link:hover { color: var(--text); }
+
+  @media (max-width: 600px) {
+    .pay-btn { padding: 16px 18px; }
+    .pay-btn .pkg-price { font-size: 1.25rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <a href="/" class="logo">stage2day</a>
+
+  <div class="checkmark">✓</div>
+
+  <h1>Order received.</h1>
+  <p class="subhead">We've got your photos and your details. Complete payment below to start your 24-hour staging.</p>
+
+  <div class="step-box">
+    <h2>Complete your payment</h2>
+    <p class="step-sub">Click the package you selected on the form. You'll be taken to a secure Stripe checkout.</p>
+
+    <div class="pay-buttons">
+
+      <!-- ===== STRIPE PAYMENT LINKS =====
+           After creating Payment Links in Stripe (one per package), replace the
+           href="#" values below with your actual Stripe Payment Link URLs.
+           They'll look like: https://buy.stripe.com/xxxxxxxxxxxxx
+      -->
+
+      <a href="#REPLACE_WITH_STRIPE_SINGLE_LINK" target="_blank" class="pay-btn">
+        <span class="pkg-name">
+          Single Image
+          <span class="pkg-detail">1 room virtually staged</span>
+        </span>
+        <span style="display:flex; align-items:center;">
+          <span class="pkg-price">$39</span>
+          <span class="arrow">→</span>
+        </span>
+      </a>
+
+      <a href="#REPLACE_WITH_STRIPE_LISTING_LINK" target="_blank" class="pay-btn">
+        <span class="pkg-name">
+          Listing Pack
+          <span class="pkg-detail">5 rooms — best for full listings</span>
+        </span>
+        <span style="display:flex; align-items:center;">
+          <span class="pkg-price">$149</span>
+          <span class="arrow">→</span>
+        </span>
+      </a>
+
+      <a href="#REPLACE_WITH_STRIPE_RENOVATION_LINK" target="_blank" class="pay-btn">
+        <span class="pkg-name">
+          Renovation Visualizer
+          <span class="pkg-detail">1 room, up to 3 design styles</span>
+        </span>
+        <span style="display:flex; align-items:center;">
+          <span class="pkg-price">$59</span>
+          <span class="arrow">→</span>
+        </span>
+      </a>
+
+    </div>
+
+    <div class="info-row">
+      <span>🔒 Secure Stripe checkout</span>
+      <span>⏱ 24-hour turnaround</span>
+      <span>♻ Unlimited revisions</span>
+    </div>
+  </div>
+
+  <p style="color: var(--text-muted); font-size: 0.95rem;">
+    Questions? Email <a href="mailto:tony@stage2day.com" style="color: var(--gold);">tony@stage2day.com</a>
+    or text <a href="tel:+18285910302" style="color: var(--gold);">+1 (828) 591-0302</a>
+  </p>
+
+  <a href="/" class="back-link">← Back to homepage</a>
+
+</div>
+
+</body>
+</html>

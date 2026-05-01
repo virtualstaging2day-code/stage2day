@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>stage2day | Virtual Staging Services — Photos That Sell Homes Faster</title>
+<meta name="description" content="Photorealistic virtual staging from $39. 24-hour turnaround. Trusted by realtors and homeowners. Upload your photos, choose a style, get magazine-quality staged images back.">
+<meta name="keywords" content="virtual staging, real estate virtual staging, virtual staging service, virtual staging near me, before and after home staging, visualize my room renovation">
+
+<!-- Open Graph -->
+<meta property="og:title" content="stage2day — Virtual Staging That Sells Homes Faster">
+<meta property="og:description" content="Photorealistic virtual staging from $39. 24-hour turnaround. Upload your photos, get magazine-quality staged images back.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://stage2day.com">
+<meta property="og:image" content="https://stage2day.com/images/og-image.jpg">
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="favicon.png">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Schema.org structured data for SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "stage2day",
+  "description": "Virtual staging service for realtors and homeowners. Photorealistic staged photos in 24 hours.",
+  "url": "https://stage2day.com",
+  "priceRange": "$$",
+  "areaServed": "United States",
+  "image": "https://stage2day.com/images/og-image.jpg"
+}
+</script>
+
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --bg: #ffffff;
+    --bg-soft: #f7f7f5;
+    --text: #1a1a1a;
+    --text-muted: #6b6b6b;
+    --accent: #1a1a1a;
+    --accent-hover: #333333;
+    --border: #e5e5e2;
+    --gold: #b8935a;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+  /* === NAV === */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(255,255,255,0.95); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 0;
+  }
+  nav .container { display: flex; justify-content: space-between; align-items: center; }
+  .logo { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.02em; color: var(--gold); text-decoration: none; }
+  .logo span { color: var(--gold); }
+  .nav-links { display: flex; gap: 32px; align-items: center; }
+  .nav-links a { color: var(--text); text-decoration: none; font-size: 0.95rem; font-weight: 500; transition: opacity 0.2s; }
+  .nav-links a:hover { opacity: 0.6; }
+  .nav-cta { background: var(--accent); color: #fff !important; padding: 10px 20px; border-radius: 100px; font-weight: 500; transition: background 0.2s; }
+  .nav-cta:hover { background: var(--accent-hover); opacity: 1 !important; }
+  .mobile-menu-btn { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; }
+
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    .nav-links.open { display: flex; position: absolute; top: 100%; left: 0; right: 0; background: #fff; flex-direction: column; padding: 24px; border-bottom: 1px solid var(--border); }
+    .mobile-menu-btn { display: block; }
+  }
+
+  /* === HERO === */
+  .hero {
+    padding: 160px 0 100px;
+    text-align: center;
+    background: linear-gradient(180deg, var(--bg-soft) 0%, var(--bg) 100%);
+  }
+  .hero h1 {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+    margin-bottom: 24px;
+    color: var(--text);
+  }
+  .hero h1 .accent { color: var(--gold); font-style: italic; font-weight: 400; }
+  .hero .subhead {
+    font-size: clamp(1.1rem, 2vw, 1.35rem);
+    color: var(--text-muted);
+    max-width: 720px;
+    margin: 0 auto 40px;
+    font-weight: 400;
+  }
+  .hero-ctas { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 60px; }
+  .btn-primary {
+    background: var(--accent); color: #fff; padding: 16px 32px; border-radius: 100px;
+    text-decoration: none; font-weight: 600; font-size: 1rem;
+    transition: transform 0.2s, background 0.2s;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
+  .btn-secondary {
+    background: transparent; color: var(--text); padding: 16px 32px; border-radius: 100px;
+    text-decoration: none; font-weight: 600; font-size: 1rem;
+    border: 1.5px solid var(--text); transition: background 0.2s, color 0.2s;
+    display: inline-block;
+  }
+  .btn-secondary:hover { background: var(--text); color: #fff; }
+
+  /* === HERO SHOWCASE SLIDER === */
+  .hero-showcase {
+    max-width: 1000px; margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* === BEFORE/AFTER SLIDER === */
+  .ba-slider {
+    position: relative; width: 100%; aspect-ratio: 16/10;
+    overflow: hidden; border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+    cursor: ew-resize;
+    user-select: none;
+    background: #ddd;
+  }
+  .ba-slider img {
+    position: absolute; top: 0; left: 0;
+    width: 100%; height: 100%; object-fit: cover;
+    pointer-events: none;
+  }
+  .ba-slider .after { z-index: 1; }
+  .ba-slider .before-wrap {
+    position: absolute; top: 0; left: 0; height: 100%; width: 50%;
+    overflow: hidden; z-index: 2;
+  }
+  .ba-slider .before-wrap img { width: 200%; max-width: none; }
+  .ba-slider .handle {
+    position: absolute; top: 0; bottom: 0; left: 50%;
+    width: 4px; background: #fff; z-index: 3;
+    transform: translateX(-50%);
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  }
+  .ba-slider .handle::before {
+    content: ''; position: absolute; top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 44px; height: 44px; border-radius: 50%;
+    background: #fff; box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+  }
+  .ba-slider .handle::after {
+    content: '⇄'; position: absolute; top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--text); font-weight: 700; font-size: 1.1rem;
+    z-index: 1;
+  }
+  .ba-slider .label {
+    position: absolute; top: 16px; padding: 6px 14px;
+    background: rgba(0,0,0,0.7); color: #fff; font-size: 0.75rem;
+    font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+    border-radius: 100px; z-index: 4;
+  }
+  .ba-slider .label.before { left: 16px; }
+  .ba-slider .label.after { right: 16px; }
+
+  /* === SECTIONS === */
+  section { padding: 100px 0; }
+  .section-header { text-align: center; max-width: 720px; margin: 0 auto 60px; }
+  .section-header .eyebrow {
+    font-size: 0.85rem; font-weight: 600; letter-spacing: 0.15em;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 16px;
+  }
+  .section-header h2 {
+    font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 700;
+    letter-spacing: -0.02em; line-height: 1.1; margin-bottom: 20px;
+  }
+  .section-header p { font-size: 1.15rem; color: var(--text-muted); }
+
+  /* === HOW IT WORKS === */
+  .how-it-works { background: var(--bg-soft); }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .step {
+    text-align: center; padding: 40px 24px;
+    background: #fff; border-radius: 16px;
+    border: 1px solid var(--border);
+  }
+  .step-number {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 56px; height: 56px; border-radius: 50%;
+    background: var(--text); color: #fff;
+    font-size: 1.25rem; font-weight: 700; margin-bottom: 24px;
+  }
+  .step h3 { font-size: 1.4rem; font-weight: 700; margin-bottom: 12px; }
+  .step p { color: var(--text-muted); }
+  @media (max-width: 768px) { .steps { grid-template-columns: 1fr; } }
+
+  /* === PORTFOLIO === */
+  .portfolio-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+  .portfolio-item .ba-slider { aspect-ratio: 4/3; }
+  .portfolio-item .caption {
+    padding: 16px 4px 0; display: flex; justify-content: space-between; align-items: center;
+  }
+  .portfolio-item .caption .room { font-weight: 600; font-size: 1.05rem; }
+  .portfolio-item .caption .style { color: var(--text-muted); font-size: 0.9rem; }
+  @media (max-width: 768px) { .portfolio-grid { grid-template-columns: 1fr; } }
+
+  /* === PRICING === */
+  .pricing { background: var(--bg-soft); }
+  .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 1100px; margin: 0 auto; }
+  .pricing-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 16px;
+    padding: 40px 32px; text-align: center; position: relative;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .pricing-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.08); }
+  .pricing-card.featured { border: 2px solid var(--gold); transform: scale(1.03); }
+  .pricing-card.featured .badge {
+    position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+    background: var(--gold); color: #fff; padding: 4px 16px;
+    border-radius: 100px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+  }
+  .pricing-card h3 { font-size: 1.3rem; font-weight: 700; margin-bottom: 12px; }
+  .pricing-card .price { font-size: 3rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+  .pricing-card .price-detail { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px; }
+  .pricing-card ul { list-style: none; text-align: left; margin-bottom: 32px; }
+  .pricing-card li { padding: 8px 0; color: var(--text-muted); display: flex; align-items: start; gap: 8px; }
+  .pricing-card li::before { content: '✓'; color: var(--gold); font-weight: 700; }
+  @media (max-width: 768px) {
+    .pricing-grid { grid-template-columns: 1fr; }
+    .pricing-card.featured { transform: none; }
+  }
+
+  /* === ORDER FORM === */
+  .order-section { background: var(--bg); }
+  .order-wrap {
+    max-width: 800px; margin: 0 auto;
+    background: var(--bg-soft); border-radius: 24px; padding: 48px;
+    border: 1px solid var(--border);
+  }
+  /* === REAL ORDER FORM === */
+  .order-form { display: flex; flex-direction: column; gap: 20px; }
+  .order-form .form-row { display: flex; flex-direction: column; }
+  .order-form label {
+    font-size: 0.9rem; font-weight: 600; color: var(--text);
+    margin-bottom: 6px; display: block;
+  }
+  .order-form input[type="text"],
+  .order-form input[type="email"],
+  .order-form input[type="tel"],
+  .order-form select,
+  .order-form textarea {
+    width: 100%; padding: 12px 14px;
+    border: 1px solid var(--border); border-radius: 8px;
+    font-family: inherit; font-size: 1rem; color: var(--text);
+    background: #fff; transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .order-form input:focus,
+  .order-form select:focus,
+  .order-form textarea:focus {
+    outline: none; border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(184, 147, 90, 0.15);
+  }
+  .order-form input[type="file"] {
+    width: 100%; padding: 14px; border: 2px dashed var(--border);
+    border-radius: 8px; background: #fff; cursor: pointer;
+    font-family: inherit; font-size: 0.95rem;
+  }
+  .order-form input[type="file"]:hover { border-color: var(--gold); }
+  .order-form small { color: var(--text-muted); font-size: 0.8rem; margin-top: 6px; display: block; font-weight: 400; }
+  .order-form textarea { resize: vertical; min-height: 100px; font-family: inherit; }
+  .order-form button[type="submit"] {
+    background: var(--accent); color: #fff;
+    padding: 16px 32px; border-radius: 100px; border: none;
+    font-weight: 600; font-size: 1.05rem; cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    margin-top: 8px;
+  }
+  .order-form button[type="submit"]:hover { background: var(--accent-hover); transform: translateY(-1px); }
+  .order-form .payment-note {
+    font-size: 0.85rem; color: var(--text-muted); text-align: center;
+    margin-top: 8px;
+  }
+  @media (max-width: 768px) {
+    .order-wrap { padding: 32px 24px; }
+  }
+
+  /* === TRUST BAR === */
+  .trust-bar {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 24px; padding: 60px 0;
+    border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    text-align: center;
+  }
+  .trust-item .number { font-size: 2rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text); }
+  .trust-item .label { color: var(--text-muted); font-size: 0.9rem; margin-top: 4px; }
+  @media (max-width: 768px) { .trust-bar { grid-template-columns: repeat(2, 1fr); } }
+
+  /* === FAQ === */
+  .faq { max-width: 800px; margin: 0 auto; }
+  .faq-item {
+    border-bottom: 1px solid var(--border);
+    padding: 24px 0; cursor: pointer;
+  }
+  .faq-question {
+    display: flex; justify-content: space-between; align-items: center;
+    font-weight: 600; font-size: 1.1rem;
+  }
+  .faq-question::after { content: '+'; font-size: 1.5rem; font-weight: 300; transition: transform 0.2s; }
+  .faq-item.open .faq-question::after { transform: rotate(45deg); }
+  .faq-answer {
+    max-height: 0; overflow: hidden; transition: max-height 0.3s, padding 0.3s;
+    color: var(--text-muted);
+  }
+  .faq-item.open .faq-answer { max-height: 400px; padding-top: 16px; }
+
+  /* === CTA BANNER === */
+  .cta-banner {
+    background: var(--text); color: #fff;
+    text-align: center; padding: 100px 24px;
+  }
+  .cta-banner h2 {
+    font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 700;
+    letter-spacing: -0.02em; margin-bottom: 16px;
+  }
+  .cta-banner p { font-size: 1.15rem; opacity: 0.8; margin-bottom: 32px; }
+  .cta-banner .btn-primary { background: var(--gold); }
+  .cta-banner .btn-primary:hover { background: #a07d44; }
+
+  /* === FOOTER === */
+  footer { background: var(--bg-soft); padding: 48px 0 32px; text-align: center; }
+  footer .logo { display: inline-block; margin-bottom: 16px; }
+  footer p { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 8px; }
+  footer .footer-links { display: flex; justify-content: center; gap: 24px; margin-top: 16px; }
+  footer .footer-links a { color: var(--text-muted); font-size: 0.9rem; text-decoration: none; }
+  footer .footer-links a:hover { color: var(--text); }
+
+  /* === STICKY MOBILE CTA === */
+  .sticky-cta {
+    display: none;
+    position: fixed; bottom: 16px; left: 16px; right: 16px;
+    z-index: 99;
+  }
+  .sticky-cta a {
+    display: block; text-align: center;
+    background: var(--accent); color: #fff;
+    padding: 16px; border-radius: 100px;
+    text-decoration: none; font-weight: 600;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  }
+  @media (max-width: 768px) { .sticky-cta { display: block; } }
+
+</style>
+</head>
+<body>
+
+<!-- ============= NAV ============= -->
+<nav>
+  <div class="container">
+    <a href="#top" class="logo">stage2day</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#how">How It Works</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#order" class="nav-cta">Order Now</a>
+    </div>
+    <button class="mobile-menu-btn" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+  </div>
+</nav>
+
+<!-- ============= HERO ============= -->
+<section class="hero" id="top">
+  <div class="container">
+    <h1>Photos that <span class="accent">sell.</span></h1>
+    <p class="subhead">stage2day turns empty, dated, or cluttered listing photos into modern, magazine-worthy rooms — in 24 hours. Trusted by realtors who close faster and homeowners who renovate smarter.</p>
+    <div class="hero-ctas">
+      <a href="#order" class="btn-primary">Stage My Photos →</a>
+      <a href="#portfolio" class="btn-secondary">See Before & After</a>
+    </div>
+  </div>
+
+  <!-- HERO BEFORE/AFTER SLIDER -->
+  <div class="hero-showcase">
+    <div class="ba-slider" data-ba-slider>
+      <img class="after" src="hero-after.jpg.png" alt="Staged great room with vaulted ceilings — modern farmhouse" onerror="this.src='images/hero-after.jpg'; this.onerror=function(){this.src='https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1600&q=80'}">
+      <div class="before-wrap">
+        <img src="hero-before.jpg.png" alt="Empty great room with olive walls — before virtual staging" onerror="this.src='images/hero-before.jpg'; this.onerror=function(){this.src='https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1600&q=80'}">
+      </div>
+      <div class="handle"></div>
+      <span class="label before">Before</span>
+      <span class="label after">After</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============= TRUST BAR ============= -->
+<div class="container">
+  <div class="trust-bar">
+    <div class="trust-item">
+      <div class="number">24hr</div>
+      <div class="label">Turnaround</div>
+    </div>
+    <div class="trust-item">
+      <div class="number">$39</div>
+      <div class="label">Starting Price</div>
+    </div>
+    <div class="trust-item">
+      <div class="number">∞</div>
+      <div class="label">Revisions</div>
+    </div>
+    <div class="trust-item">
+      <div class="number">100%</div>
+      <div class="label">Money-Back Guarantee</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============= HOW IT WORKS ============= -->
+<section class="how-it-works" id="how">
+  <div class="container">
+    <div class="section-header">
+      <div class="eyebrow">How It Works</div>
+      <h2>Three steps. <span style="color:var(--gold); font-style:italic; font-weight:400;">One day.</span></h2>
+      <p>No phone calls. No consultations. No hidden steps.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">1</div>
+        <h3>Upload</h3>
+        <p>Send us your photos, pick a room style, and choose a package. Takes 2 minutes.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <h3>We Stage</h3>
+        <p>Our designers create photorealistic, magazine-quality staged versions of your rooms.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <h3>You Receive</h3>
+        <p>High-resolution staged images delivered to your inbox within 24 hours. Ready for the MLS.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= PORTFOLIO ============= -->
+<section id="portfolio">
+  <div class="container">
+    <div class="section-header">
+      <div class="eyebrow">Portfolio</div>
+      <h2>Real photos. <span style="color:var(--gold); font-style:italic; font-weight:400;">Real transformations.</span></h2>
+      <p>Drag the slider on each image to compare before and after.</p>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <!-- PORTFOLIO ITEM 1 — Tony's first real transformation
+           (falls back to placeholder Unsplash photos until you save your real
+            hero-before.jpg / hero-after.jpg into /images/) -->
+      <div class="portfolio-item">
+        <div class="ba-slider" data-ba-slider>
+          <img class="after" src="hero-after.jpg.png" alt="Staged great room with vaulted ceilings — modern farmhouse" onerror="this.src='images/hero-after.jpg'; this.onerror=function(){this.src='https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1600&q=80'}">
+          <div class="before-wrap">
+            <img src="hero-before.jpg.png" alt="Empty great room with olive walls before virtual staging" onerror="this.src='images/hero-before.jpg'; this.onerror=function(){this.src='https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1600&q=80'}">
+          </div>
+          <div class="handle"></div>
+          <span class="label before">Before</span>
+          <span class="label after">After</span>
+        </div>
+        <div class="caption">
+          <span class="room">Great Room</span>
+          <span class="style">Modern Farmhouse</span>
+        </div>
+      </div>
+
+      <!-- PORTFOLIO ITEM 2 — Basement entertainment lounge -->
+      <div class="portfolio-item">
+        <div class="ba-slider" data-ba-slider>
+          <img class="after" src="portfolio-2-after.png" alt="Staged basement entertainment lounge with home theater and pool table">
+          <div class="before-wrap">
+            <img src="portfolio-2-before.png" alt="Empty basement before virtual staging">
+          </div>
+          <div class="handle"></div>
+          <span class="label before">Before</span>
+          <span class="label after">After</span>
+        </div>
+        <div class="caption">
+          <span class="room">Basement</span>
+          <span class="style">Entertainment Lounge</span>
+        </div>
+      </div>
+
+      <!-- PORTFOLIO ITEM 3 — Twilight curb appeal -->
+      <div class="portfolio-item">
+        <div class="ba-slider" data-ba-slider>
+          <img class="after" src="portfolio-3-after.png" alt="Staged home exterior at twilight with landscape lighting and lush gardens">
+          <div class="before-wrap">
+            <img src="portfolio-3-before.png" alt="Home exterior before virtual staging with bare landscaping">
+          </div>
+          <div class="handle"></div>
+          <span class="label before">Before</span>
+          <span class="label after">After</span>
+        </div>
+        <div class="caption">
+          <span class="room">Exterior</span>
+          <span class="style">Twilight Curb Appeal</span>
+        </div>
+      </div>
+
+      <!-- PORTFOLIO ITEM 4 — Outdoor entertainment patio -->
+      <div class="portfolio-item">
+        <div class="ba-slider" data-ba-slider>
+          <img class="after" src="portfolio-4-after.png" alt="Staged outdoor patio with fire pit, sectional, outdoor kitchen, and string lights">
+          <div class="before-wrap">
+            <img src="portfolio-4-before.png" alt="Empty concrete patio before virtual staging">
+          </div>
+          <div class="handle"></div>
+          <span class="label before">Before</span>
+          <span class="label after">After</span>
+        </div>
+        <div class="caption">
+          <span class="room">Patio</span>
+          <span class="style">Outdoor Entertainment</span>
+        </div>
+      </div>
+
+      <!-- PORTFOLIO ITEM 5 — Primary bedroom with warm minimalist styling -->
+      <div class="portfolio-item">
+        <div class="ba-slider" data-ba-slider>
+          <img class="after" src="portfolio-5-after.png" alt="Staged primary bedroom with hardwood floors, upholstered bed, and organic modern decor">
+          <div class="before-wrap">
+            <img src="portfolio-5-before.png" alt="Empty bedroom with worn carpet before virtual staging">
+          </div>
+          <div class="handle"></div>
+          <span class="label before">Before</span>
+          <span class="label after">After</span>
+        </div>
+        <div class="caption">
+          <span class="room">Primary Bedroom</span>
+          <span class="style">Warm Minimalist</span>
+        </div>
+      </div>
+
+      <!-- PORTFOLIO ITEM 6 — Living room coastal modern -->
+      <div class="portfolio-item">
+        <div class="ba-slider" data-ba-slider>
+          <img class="after" src="portfolio-6-after.png" alt="Staged living room with cream sectional, hardwood floors, and coastal modern decor">
+          <div class="before-wrap">
+            <img src="portfolio-6-before.png" alt="Cluttered dated living room before virtual staging">
+          </div>
+          <div class="handle"></div>
+          <span class="label before">Before</span>
+          <span class="label after">After</span>
+        </div>
+        <div class="caption">
+          <span class="room">Living Room</span>
+          <span class="style">Coastal Modern</span>
+        </div>
+      </div>
+
+      <!-- PORTFOLIO ITEM 7 — Family room modern refresh -->
+      <div class="portfolio-item">
+        <div class="ba-slider" data-ba-slider>
+          <img class="after" src="portfolio-7-after.png" alt="Staged family room with hardwood floors, neutral sectional, and modern decor">
+          <div class="before-wrap">
+            <img src="portfolio-7-before.png" alt="Dated family room with green carpet before virtual staging">
+          </div>
+          <div class="handle"></div>
+          <span class="label before">Before</span>
+          <span class="label after">After</span>
+        </div>
+        <div class="caption">
+          <span class="room">Family Room</span>
+          <span class="style">Modern Refresh</span>
+        </div>
+      </div>
+
+      <!-- ===== ADD MORE PORTFOLIO ITEMS HERE AS YOU GET MORE PHOTOS =====
+           Copy the block above, change the image filenames (e.g. portfolio-8-before.jpg),
+           and update the room/style caption. Save the new photos in /images/ with matching names.
+      -->
+
+      <!-- "Coming soon" tile — replace with real portfolio items as you add them -->
+      <div class="portfolio-item">
+        <div style="aspect-ratio: 4/3; border-radius: 16px; background: var(--bg-soft); border: 2px dashed var(--border); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px;">
+          <div style="font-size: 2rem; margin-bottom: 16px;">+</div>
+          <div style="font-weight: 600; font-size: 1.1rem; margin-bottom: 8px;">Your transformation here</div>
+          <div style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px;">New work added weekly. Be among our first featured clients.</div>
+          <a href="#order" class="btn-primary" style="font-size: 0.9rem; padding: 12px 24px;">Stage My Room →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============= PRICING ============= -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="section-header">
+      <div class="eyebrow">Pricing</div>
+      <h2>Simple. <span style="color:var(--gold); font-style:italic; font-weight:400;">Honest.</span></h2>
+      <p>No subscriptions. No surprise fees. Pay per project.</p>
+    </div>
+
+    <div class="pricing-grid">
+
+      <div class="pricing-card">
+        <h3>Single Image</h3>
+        <div class="price">$39</div>
+        <div class="price-detail">per room, one style</div>
+        <ul>
+          <li>1 room virtually staged</li>
+          <li>Choose any style</li>
+          <li>24-hour turnaround</li>
+          <li>Unlimited revisions</li>
+          <li>High-resolution delivery</li>
+        </ul>
+        <a href="#order" class="btn-primary" style="display:block;">Order Single</a>
+      </div>
+
+      <div class="pricing-card featured">
+        <div class="badge">Most Popular</div>
+        <h3>Listing Pack</h3>
+        <div class="price">$149</div>
+        <div class="price-detail">5 rooms, full listing</div>
+        <ul>
+          <li>5 rooms virtually staged</li>
+          <li>Consistent style across rooms</li>
+          <li>24-hour turnaround</li>
+          <li>Unlimited revisions</li>
+          <li>MLS-ready files</li>
+          <li>Watermarked + clean versions</li>
+        </ul>
+        <a href="#order" class="btn-primary" style="display:block;">Order Listing Pack</a>
+      </div>
+
+      <div class="pricing-card">
+        <h3>Renovation Visualizer</h3>
+        <div class="price">$59</div>
+        <div class="price-detail">1 room, 3 design options</div>
+        <ul>
+          <li>1 room, up to 3 styles</li>
+          <li>Compare options side-by-side</li>
+          <li>24-hour turnaround</li>
+          <li>Unlimited revisions</li>
+          <li>Perfect for homeowners</li>
+        </ul>
+        <a href="#order" class="btn-primary" style="display:block;">Visualize My Room</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============= ORDER FORM ============= -->
+<section class="order-section" id="order">
+  <div class="container">
+    <div class="section-header">
+      <div class="eyebrow">Order</div>
+      <h2>Ready to <span style="color:var(--gold); font-style:italic; font-weight:400;">stage?</span></h2>
+      <p>Upload your photos, pick a style, pay securely. Done in 2 minutes.</p>
+    </div>
+
+    <div class="order-wrap">
+
+      <!-- ===== ORDER FORM (submits to Google Apps Script) ===== -->
+      <form id="orderForm" class="order-form" novalidate>
+        <!-- Honeypot for spam (hidden field bots will fill, humans won't) -->
+        <p hidden aria-hidden="true">
+          <label>Don't fill this out if you're human: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+        </p>
+
+        <div class="form-row">
+          <label for="name">Your name *</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Phone *</label>
+          <input type="tel" id="phone" name="phone" required>
+        </div>
+
+        <div class="form-row">
+          <label for="customer_type">I am a... *</label>
+          <select id="customer_type" name="customer_type" required>
+            <option value="">Select one</option>
+            <option>Realtor</option>
+            <option>Homeowner</option>
+            <option>Designer</option>
+            <option>Investor / Flipper</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="package">Package *</label>
+          <select id="package" name="package" required>
+            <option value="">Select package</option>
+            <option value="Single Image - $39">Single Image — $39 (1 room)</option>
+            <option value="Listing Pack - $149">Listing Pack — $149 (5 rooms)</option>
+            <option value="Renovation Visualizer - $59">Renovation Visualizer — $59 (1 room, 3 styles)</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="style">Preferred style *</label>
+          <select id="style" name="style" required>
+            <option value="">Select style</option>
+            <option>Modern Farmhouse</option>
+            <option>Coastal Modern</option>
+            <option>Warm Minimalist</option>
+            <option>Modern Refresh</option>
+            <option>Scandinavian</option>
+            <option>Luxury</option>
+            <option>Mid-Century Modern</option>
+            <option>Traditional</option>
+            <option>Entertainment Lounge</option>
+            <option>Designer's Choice</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="photos">Upload your photos *</label>
+          <input type="file" id="photos" name="photos" multiple accept="image/*" required>
+          <small>Up to 10 photos. JPG or PNG. Max 8MB per file.</small>
+        </div>
+
+        <div class="form-row">
+          <label for="notes">Notes / special requests</label>
+          <textarea id="notes" name="notes" rows="4" placeholder="Anything specific you want — colors, furniture preferences, things to remove, etc."></textarea>
+        </div>
+
+        <button type="submit">Submit Order →</button>
+        <p class="payment-note">After you submit, you'll be taken to a secure Stripe checkout to complete payment. Your photos won't be staged until payment is received.</p>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============= FAQ ============= -->
+<section id="faq">
+  <div class="container">
+    <div class="section-header">
+      <div class="eyebrow">FAQ</div>
+      <h2>Common <span style="color:var(--gold); font-style:italic; font-weight:400;">questions.</span></h2>
+    </div>
+
+    <div class="faq">
+
+      <div class="faq-item" onclick="this.classList.toggle('open')">
+        <div class="faq-question">How realistic does virtual staging look?</div>
+        <div class="faq-answer">Photorealistic. When done well — and ours is — virtual staging is indistinguishable from physical staging in MLS photos. We use accurate lighting, proper shadows, and correct perspective to ensure the result looks like a photograph, not a render.</div>
+      </div>
+
+      <div class="faq-item" onclick="this.classList.toggle('open')">
+        <div class="faq-question">Is virtual staging legal for MLS listings?</div>
+        <div class="faq-answer">Yes, in every U.S. market. Most MLS systems require disclosure that the photo is virtually staged — typically a small caption on the image. We provide both watermarked and clean versions of every image so you can comply with your local rules.</div>
+      </div>
+
+      <div class="faq-item" onclick="this.classList.toggle('open')">
+        <div class="faq-question">How fast do I get my staged photos?</div>
+        <div class="faq-answer">Within 24 hours of receiving your order. If you need it faster, contact us for rush options.</div>
+      </div>
+
+      <div class="faq-item" onclick="this.classList.toggle('open')">
+        <div class="faq-question">What if I don't like the result?</div>
+        <div class="faq-answer">Unlimited revisions are included with every package. We'll keep adjusting until you're satisfied — full stop. If we still can't get it right, you get a full refund.</div>
+      </div>
+
+      <div class="faq-item" onclick="this.classList.toggle('open')">
+        <div class="faq-question">Do you offer volume discounts for agents?</div>
+        <div class="faq-answer">Yes. If you list more than 10 properties per year, contact us for our agent partner program — significantly discounted per-image pricing and priority turnaround.</div>
+      </div>
+
+      <div class="faq-item" onclick="this.classList.toggle('open')">
+        <div class="faq-question">Can you stage exterior photos too?</div>
+        <div class="faq-answer">Yes. We can add landscaping, remove cars, replace dead grass with green lawns, change sky conditions, and add patio furniture or pool accessories.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============= CTA BANNER ============= -->
+<section class="cta-banner">
+  <h2>Stop losing buyers to <em style="color:var(--gold);">bad photos.</em></h2>
+  <p>Stage your first room today. Get it back tomorrow.</p>
+  <a href="#order" class="btn-primary">Stage My First Photo →</a>
+</section>
+
+<!-- ============= FOOTER ============= -->
+<footer>
+  <div class="container">
+    <a href="#top" class="logo">stage2day</a>
+    <p>Photorealistic virtual staging for realtors and homeowners.</p>
+    <p>📧 tony@stage2day.com &nbsp;|&nbsp; 📱 +1 (828) 591-0302</p>
+    <div class="footer-links">
+      <a href="#how">How It Works</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#order">Order</a>
+    </div>
+    <p style="margin-top:24px; font-size:0.8rem;">© 2026 stage2day. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ============= STICKY MOBILE CTA ============= -->
+<div class="sticky-cta">
+  <a href="#order">Stage My Photos →</a>
+</div>
+
+<!-- ============= JAVASCRIPT ============= -->
+<script>
+  // Before/After slider drag functionality
+  document.querySelectorAll('[data-ba-slider]').forEach(slider => {
+    const wrap = slider.querySelector('.before-wrap');
+    const wrapImg = wrap.querySelector('img');
+    const handle = slider.querySelector('.handle');
+    let isDragging = false;
+
+    function setPosition(x) {
+      const rect = slider.getBoundingClientRect();
+      let percent = ((x - rect.left) / rect.width) * 100;
+      percent = Math.max(0, Math.min(100, percent));
+      wrap.style.width = percent + '%';
+      wrapImg.style.width = (100 / percent) * 100 + '%';
+      handle.style.left = percent + '%';
+    }
+
+    function startDrag(e) {
+      isDragging = true;
+      e.preventDefault();
+    }
+    function moveDrag(e) {
+      if (!isDragging) return;
+      const x = e.touches ? e.touches[0].clientX : e.clientX;
+      setPosition(x);
+    }
+    function endDrag() { isDragging = false; }
+
+    slider.addEventListener('mousedown', startDrag);
+    slider.addEventListener('touchstart', startDrag, {passive: true});
+    window.addEventListener('mousemove', moveDrag);
+    window.addEventListener('touchmove', moveDrag, {passive: true});
+    window.addEventListener('mouseup', endDrag);
+    window.addEventListener('touchend', endDrag);
+
+    // Click anywhere on slider to jump
+    slider.addEventListener('click', (e) => {
+      if (e.target === handle) return;
+      setPosition(e.clientX);
+    });
+
+    // Initialize the wrap img width correctly
+    requestAnimationFrame(() => {
+      wrapImg.style.width = '200%';
+    });
+  });
+
+  // Close mobile menu on link click
+  document.querySelectorAll('#navLinks a').forEach(link => {
+    link.addEventListener('click', () => {
+      document.getElementById('navLinks').classList.remove('open');
+    });
+  });
+
+  // ===== ORDER FORM SUBMISSION (Google Apps Script) =====
+  const ORDER_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyWpesjP7IzGEFMsAXHUT7q_RiLK1t0KgvAsdg6YeUQAIF4OCM8DYrSyfl_D7D2qzIW/exec';
+
+  const orderForm = document.getElementById('orderForm');
+  if (orderForm) {
+    const submitBtn = orderForm.querySelector('button[type="submit"]');
+    const originalBtnText = submitBtn.textContent;
+
+    // Read a single File as base64
+    function fileToBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => {
+          // result looks like "data:image/jpeg;base64,/9j/4AAQ..." — strip the prefix
+          const base64 = reader.result.split(',')[1];
+          resolve({ name: file.name, type: file.type, size: file.size, data: base64 });
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    orderForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      // Honeypot check — if the hidden field has a value, it's a bot
+      if (orderForm.querySelector('[name="bot-field"]').value) return;
+
+      // Native HTML5 validation
+      if (!orderForm.checkValidity()) {
+        orderForm.reportValidity();
+        return;
+      }
+
+      // Validate Apps Script endpoint is configured
+      if (ORDER_ENDPOINT.startsWith('REPLACE_')) {
+        alert('The order form is not yet connected to the backend. Please email tony@stage2day.com to place your order.');
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Uploading photos…';
+
+      try {
+        // Encode photos
+        const photoFiles = Array.from(orderForm.querySelector('[name="photos"]').files);
+        const totalSize = photoFiles.reduce((sum, f) => sum + f.size, 0);
+
+        if (totalSize > 40 * 1024 * 1024) {
+          alert('Total photo size is over 40MB. Please compress your images or send fewer photos at once. You can also email them directly to tony@stage2day.com.');
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalBtnText;
+          return;
+        }
+
+        const photos = await Promise.all(photoFiles.map(fileToBase64));
+
+        submitBtn.textContent = 'Submitting order…';
+
+        // Build payload
+        const payload = {
+          name: orderForm.querySelector('[name="name"]').value.trim(),
+          email: orderForm.querySelector('[name="email"]').value.trim(),
+          phone: orderForm.querySelector('[name="phone"]').value.trim(),
+          customer_type: orderForm.querySelector('[name="customer_type"]').value,
+          package: orderForm.querySelector('[name="package"]').value,
+          style: orderForm.querySelector('[name="style"]').value,
+          notes: orderForm.querySelector('[name="notes"]').value.trim(),
+          photos: photos,
+          submitted_at: new Date().toISOString()
+        };
+
+        // POST as text/plain to avoid CORS preflight on Apps Script
+        const response = await fetch(ORDER_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
+
+        const result = await response.json();
+
+        if (result.success) {
+          // Redirect to success page with package info in query string so it can preselect the right Stripe link
+          const pkg = encodeURIComponent(payload.package);
+          window.location.href = '/success.html?pkg=' + pkg;
+        } else {
+          throw new Error(result.error || 'Submission failed');
+        }
+      } catch (err) {
+        console.error('Order submission error:', err);
+        alert('Something went wrong submitting your order. Please try again or email tony@stage2day.com directly.\n\nError: ' + err.message);
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalBtnText;
+      }
+    });
+  }
+</script>
+
+<!-- ===== GOOGLE ANALYTICS - Replace G-XXXXXXX with your GA4 ID =====
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXX');
+</script>
+-->
+
+</body>
+</html>
